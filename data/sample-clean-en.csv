@@ -1,0 +1,31 @@
+﻿File,Format,Year,Size (MB),Importance,Retention,Media,Note,Checksum
+publication_01.pdf,pdf,2019,2.3,High,Permanent,HDD,PDF/A conversion,sha256:0001
+publication_02.pdf,pdf,2020,2.6,High,Permanent,HDD,PDF/A conversion,sha256:0002
+publication_03.pdf,pdf,2021,2.9,High,Permanent,HDD,PDF/A conversion,sha256:0003
+publication_04.pdf,pdf,2022,3.2,High,Permanent,HDD,PDF/A conversion,sha256:0004
+publication_05.pdf,pdf,2023,3.5,High,Permanent,HDD,PDF/A conversion,sha256:0005
+publication_06.pdf,pdf,2018,3.8,High,Permanent,HDD,PDF/A conversion,sha256:0006
+publication_07.pdf,pdf,2019,4.1,High,Permanent,HDD,PDF/A conversion,sha256:0007
+publication_08.pdf,pdf,2020,4.4,High,Permanent,HDD,PDF/A conversion,sha256:0008
+publication_09.pdf,pdf,2021,4.7,High,Permanent,HDD,PDF/A conversion,sha256:0009
+publication_10.pdf,pdf,2022,5.0,High,Permanent,HDD,PDF/A conversion,sha256:000a
+minutes_master_01.wav,wav,2021,64,High,Permanent,HDD,,sha256:000b
+minutes_master_02.wav,wav,2022,68,High,Permanent,HDD,,sha256:000c
+minutes_master_03.wav,wav,2023,72,High,Permanent,HDD,,sha256:000d
+interview_01.flac,flac,2022,33,High,Permanent,HDD,,sha256:000e
+interview_02.flac,flac,2023,36,High,Permanent,HDD,,sha256:000f
+memo_01.txt,txt,2022,0.1,Medium,5 years,HDD,,sha256:0010
+memo_02.txt,txt,2022,0.2,Medium,5 years,HDD,,sha256:0011
+memo_03.txt,txt,2022,0.3,Medium,5 years,HDD,,sha256:0012
+survey-data_01.csv,csv,2022,0.4,High,Permanent,HDD,,sha256:0013
+survey-data_02.csv,csv,2023,0.8,High,Permanent,HDD,,sha256:0014
+survey-data_03.csv,csv,2024,1.2,High,Permanent,HDD,,sha256:0015
+photo-master_01.tif,tif,2020,20,High,Permanent,HDD,,sha256:0016
+photo-master_02.tif,tif,2021,22,High,Permanent,HDD,,sha256:0017
+figure_01.png,png,2022,1.2,Medium,5 years,HDD,,sha256:0018
+figure_02.png,png,2022,2.4,Medium,5 years,HDD,,sha256:0019
+project-plan_01.docx,docx,2023,0.5,High,10 years,HDD,,sha256:001a
+project-plan_02.docx,docx,2024,1.0,High,10 years,HDD,,sha256:001b
+minutes_01.hwpx,hwpx,2023,0.6,High,Permanent,HDD,,sha256:001c
+minutes_02.hwpx,hwpx,2023,1.2,High,Permanent,HDD,,sha256:001d
+budget_01.xlsx,xlsx,2024,0.8,High,10 years,HDD,,sha256:001e

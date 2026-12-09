@@ -1,0 +1,41 @@
+﻿File,Format,Year,Size (MB),Importance,Retention,Media,Note,Checksum
+2020_handbook.pdf,pdf,2020,2.4,High,Permanent,HDD,,sha256:9f2c
+2019_minutes_001.hwp,hwp,2019,0.8,High,Permanent,HDD,,
+2019_minutes_002.hwp,hwp,2019,0.9,High,Permanent,HDD,,
+2018_budget.xls,xls,2018,1.2,High,10 years,HDD,,sha256:1a44
+2021_project-plan.docx,docx,2021,0.5,Medium,5 years,HDD,,sha256:7b01
+2017_policy-report.doc,doc,2017,1.1,Medium,10 years,CD,,
+2016_event-poster.psd,psd,2016,120,Low,5 years,CD,font embedded,sha256:44d0
+2015_banner-draft.ai,ai,2015,86,Low,5 years,CD,linked files,
+2014_building-plan.dwg,dwg,2014,12,High,30 years,외장,,sha256:0c19
+2022_event-photo_01.jpg,jpg,2022,4.2,Medium,5 years,HDD,,sha256:88ab
+2022_event-photo_02.jpg,jpg,2022,3.8,Medium,5 years,HDD,,sha256:89ac
+2013_event-video.avi,avi,2013,700,Medium,Permanent,DVD,,sha256:ee31
+2020_interview.mp3,mp3,2020,8.4,High,Permanent,HDD,,
+2020_interview_master.wav,wav,2020,84,High,Permanent,HDD,,sha256:2b7e
+2019_training-video.mp4,mp4,2019,320,Medium,5 years,HDD,,sha256:5c02
+2012_promo.wmv,wmv,2012,210,Low,5 years,DVD,,
+2021_survey-data.csv,csv,2021,0.3,High,Permanent,HDD,,sha256:71aa
+2021_survey-codes.xlsx,xlsx,2021,0.2,High,Permanent,HDD,,sha256:71ab
+2018_civil-db.mdb,mdb,2018,45,High,30 years,HDD,password set,sha256:c0de
+2018_civil-db_backup.zip,zip,2018,40,Medium,30 years,외장,,sha256:c0df
+2016_photo-master.tif,tif,2016,23,High,Permanent,DVD,,sha256:9a10
+2016_photo-master_edit.tif,tif,2016,31,High,Permanent,DVD,font embedded,sha256:9a11
+2023_publication_01.pdf,pdf,2023,3.1,High,Permanent,HDD,,sha256:aa01
+2023_publication.pdf,pdf,2023,3.4,High,Permanent,HDD,,sha256:aa02
+2020_publication.pdf,pdf,2020,2.9,Medium,Permanent,HDD,,
+2011_survey-results.xls,xls,2011,0.7,Low,5 years,CD,,
+2010_org-chart.ppt,ppt,2010,1.4,Low,5 years,CD,,
+2024_minutes.hwpx,hwpx,2024,0.6,High,Permanent,HDD,,sha256:bb10
+2024_project-report.pdf,pdf,2024,4.2,High,Permanent,HDD,PDF/A conversion,sha256:bb11
+2019_web-archive.html,html,2019,12,Medium,5 years,HDD,external links,
+2021_briefing.pptx,pptx,2021,18,Medium,5 years,HDD,linked files,sha256:cc20
+2017_contract.docx,docx,2017,0.3,High,30 years,HDD,password set,sha256:cc21
+2015_plan_backup.dwg,dwg,2015,10,Medium,30 years,외장,,
+2013_slides.ppt,ppt,2013,,Low,5 years,CD,,
+2022_site-record.xyz,xyz,2022,0.2,Medium,5 years,HDD,,
+2019_notice.hwp,hwp,,0.4,Medium,10 years,HDD,,
+2020_photo-set.zip,zip,2020,980,Medium,10 years,외장,,sha256:dd30
+2018_video-master.mov,mov,2018,1500,High,Permanent,외장,,sha256:dd31
+2018_civil-db.mdb,mdb,2019,12,High,30 years,HDD,,
+2020_handbook.pdf,pdf,2020,2.4,High,Permanent,HDD,,
