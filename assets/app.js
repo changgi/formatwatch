@@ -402,13 +402,15 @@ function renderMap(r, years) {
   box.innerHTML = "";
   if (!r.files.length) return;
   const maxAge = Math.max(10, ...r.files.map((f) => f.age));
+  const hasUnknown = r.files.some((f) => !f.year);
+  const domain = maxAge + (hasUnknown ? 1.6 : 0);
   const W = 720;
   const H = 300;
   const L = 92;
   const R = 18;
   const TP = 18;
   const B = 38;
-  const x = (age) => L + (age / maxAge) * (W - L - R);
+  const x = (age) => L + (age / domain) * (W - L - R);
   const y = (tier) => TP + ((4 - tier) / 4) * (H - TP - B);
 
   const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
@@ -442,16 +444,26 @@ function renderMap(r, years) {
     tx.textContent = EN ? `${age}y` : `${age}년`;
     svg.appendChild(tx);
   }
+  if (hasUnknown) {
+    const tx = document.createElementNS("http://www.w3.org/2000/svg", "text");
+    tx.setAttribute("x", x(maxAge + 1));
+    tx.setAttribute("y", H - 14);
+    tx.setAttribute("text-anchor", "middle");
+    tx.setAttribute("class", "map-label");
+    tx.textContent = EN ? "no year" : "연도 미상";
+    svg.appendChild(tx);
+  }
 
   const groups = new Map();
   r.files.forEach((f) => {
-    const key = `${f.age}:${f.tier}`;
+    const key = f.year == null ? `u:${f.tier}` : `${f.age}:${f.tier}`;
     const g = groups.get(key) || [];
     g.push(f);
     groups.set(key, g);
   });
   for (const [key, list] of groups) {
-    const [age, tier] = key.split(":").map(Number);
+    const [ageRaw, tier] = key.split(":");
+    const age = ageRaw === "u" ? maxAge + 1 : Number(ageRaw);
     list.forEach((f, i) => {
       const jitter = (i - (list.length - 1) / 2) * 5;
       const dot = document.createElementNS("http://www.w3.org/2000/svg", "circle");
