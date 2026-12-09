@@ -950,3 +950,9 @@ select.text-input { width: 118px; }
   .shelf-row { grid-template-columns: 96px minmax(0, 1fr); }
   .shelf-row__count { display: none; }
 }
+
+/* 위험 지도 KPI — 다섯 칸 */
+#map-kpis { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+@media (max-width: 860px) {
+  #map-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
