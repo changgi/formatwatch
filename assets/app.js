@@ -450,7 +450,7 @@ function renderMap(r, years) {
     tx.setAttribute("y", H - 14);
     tx.setAttribute("text-anchor", "middle");
     tx.setAttribute("class", "map-label");
-    tx.textContent = EN ? "no year" : "연도 미상";
+    tx.textContent = EN ? "n/a" : "미상";
     svg.appendChild(tx);
   }
 
